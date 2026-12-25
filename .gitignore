@@ -1,0 +1,26 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+catboost_info/
+
+# Large binaries & raw datasets
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pkl
+*.npy
+*.keras
+*.pt
+*.pth
+*.zip
+*.mp4
+*.m4a

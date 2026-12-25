@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="704.125234pt" height="341.197969pt" viewBox="0 0 704.125234 341.197969" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-07-30T15:42:59.197063</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 341.197969 
+L 704.125234 341.197969 
+L 704.125234 0 
+L 0 0 
+z
+" style="fill: #f3ede3"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 194.725234 333.997969 
+L 696.925234 333.997969 
+L 696.925234 29.077969 
+L 194.725234 29.077969 
+z
+" style="fill: #f3ede3"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="ytick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m4eaac057b5" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m4eaac057b5" x="194.725234" y="311.475469" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2d2a26" x="187.725234" y="315.084727" transform="rotate(-0 187.725234 315.084727)">Pemeriksaan Kesehatan Umum (MCU)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m4eaac057b5" x="194.725234" y="282.600469" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2d2a26" x="187.725234" y="286.209727" transform="rotate(-0 187.725234 286.209727)">Faringitis Akut</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m4eaac057b5" x="194.725234" y="253.725469" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2d2a26" x="187.725234" y="257.334727" transform="rotate(-0 187.725234 257.334727)">Pemeriksaan Administratif</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m4eaac057b5" x="194.725234" y="224.850469" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2d2a26" x="187.725234" y="228.459727" transform="rotate(-0 187.725234 228.459727)">Gangguan Jaringan Lunak</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m4eaac057b5" x="194.725234" y="195.975469" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2d2a26" x="187.725234" y="199.584727" transform="rotate(-0 187.725234 199.584727)">Hipertensi</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m4eaac057b5" x="194.725234" y="167.100469" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2d2a26" x="187.725234" y="170.709727" transform="rotate(-0 187.725234 170.709727)">Demam Tidak Diketahui Asal</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m4eaac057b5" x="194.725234" y="138.225469" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2d2a26" x="187.725234" y="141.834727" transform="rotate(-0 187.725234 141.834727)">Dispepsia (Sakit Perut)</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m4eaac057b5" x="194.725234" y="109.350469" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2d2a26" x="187.725234" y="112.959727" transform="rotate(-0 187.725234 112.959727)">Penyakit Pulpa &amp; Jaringan Gigi</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m4eaac057b5" x="194.725234" y="80.475469" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2d2a26" x="187.725234" y="84.084727" transform="rotate(-0 187.725234 84.084727)">Nasofaringitis Akut</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m4eaac057b5" x="194.725234" y="51.600469" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2d2a26" x="187.725234" y="55.209727" transform="rotate(-0 187.725234 55.209727)">ISPA Akut (saluran napas atas)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 194.725234 320.137969 
+L 641.598116 320.137969 
+L 641.598116 302.812969 
+L 194.725234 302.812969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #efd9d4"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 194.725234 291.262969 
+L 641.598116 291.262969 
+L 641.598116 273.937969 
+L 194.725234 273.937969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #efd9d4"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 194.725234 262.387969 
+L 641.598116 262.387969 
+L 641.598116 245.062969 
+L 194.725234 245.062969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #efd9d4"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 194.725234 233.512969 
+L 641.598116 233.512969 
+L 641.598116 216.187969 
+L 194.725234 216.187969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #efd9d4"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 194.725234 204.637969 
+L 641.598116 204.637969 
+L 641.598116 187.312969 
+L 194.725234 187.312969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #efd9d4"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 194.725234 175.762969 
+L 641.598116 175.762969 
+L 641.598116 158.437969 
+L 194.725234 158.437969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #efd9d4"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 194.725234 146.887969 
+L 641.598116 146.887969 
+L 641.598116 129.562969 
+L 194.725234 129.562969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #efd9d4"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 194.725234 118.012969 
+L 641.598116 118.012969 
+L 641.598116 100.687969 
+L 194.725234 100.687969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #efd9d4"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 194.725234 89.137969 
+L 641.598116 89.137969 
+L 641.598116 71.812969 
+L 194.725234 71.812969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #efd9d4"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 194.725234 60.262969 
+L 641.598116 60.262969 
+L 641.598116 42.937969 
+L 194.725234 42.937969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #efd9d4"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 194.725234 333.997969 
+L 696.925234 333.997969 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 194.725234 320.137969 
+L 323.844708 320.137969 
+L 323.844708 302.812969 
+L 194.725234 302.812969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #b2453a"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 194.725234 291.262969 
+L 332.027056 291.262969 
+L 332.027056 273.937969 
+L 194.725234 273.937969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #b2453a"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 194.725234 262.387969 
+L 342.623702 262.387969 
+L 342.623702 245.062969 
+L 194.725234 245.062969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #b2453a"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 194.725234 233.512969 
+L 360.544055 233.512969 
+L 360.544055 216.187969 
+L 194.725234 216.187969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #b2453a"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 194.725234 204.637969 
+L 372.645848 204.637969 
+L 372.645848 187.312969 
+L 194.725234 187.312969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #b2453a"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 194.725234 175.762969 
+L 379.787725 175.762969 
+L 379.787725 158.437969 
+L 194.725234 158.437969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #b2453a"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 194.725234 146.887969 
+L 380.72718 146.887969 
+L 380.72718 129.562969 
+L 194.725234 129.562969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #b2453a"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 194.725234 118.012969 
+L 438.963275 118.012969 
+L 438.963275 100.687969 
+L 194.725234 100.687969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #b2453a"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 194.725234 89.137969 
+L 478.501189 89.137969 
+L 478.501189 71.812969 
+L 194.725234 71.812969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #b2453a"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 194.725234 60.262969 
+L 620.318455 60.262969 
+L 620.318455 42.937969 
+L 194.725234 42.937969 
+z
+" clip-path="url(#p6d745ff01d)" style="fill: #8c3a2e"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d2a26" x="330.228606" y="314.096875" transform="rotate(-0 330.228606 314.096875)">12,782</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d2a26" x="338.410954" y="285.221875" transform="rotate(-0 338.410954 285.221875)">13,592</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d2a26" x="349.0076" y="256.346875" transform="rotate(-0 349.0076 256.346875)">14,641</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d2a26" x="366.927953" y="227.471875" transform="rotate(-0 366.927953 227.471875)">16,415</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d2a26" x="379.029747" y="198.596875" transform="rotate(-0 379.029747 198.596875)">17,613</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d2a26" x="386.171623" y="169.721875" transform="rotate(-0 386.171623 169.721875)">18,320</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d2a26" x="387.111078" y="140.846875" transform="rotate(-0 387.111078 140.846875)">18,413</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d2a26" x="445.347173" y="111.971875" transform="rotate(-0 445.347173 111.971875)">24,178</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d2a26" x="484.885087" y="83.096875" transform="rotate(-0 484.885087 83.096875)">28,092</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d2a26" x="626.702353" y="54.221875" transform="rotate(-0 626.702353 54.221875)">42,131</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #154f30" x="445.825234" y="17.077969" transform="rotate(-0 445.825234 17.077969)">10 Diagnosa Penyakit Terbanyak — Kota Yogyakarta (2025)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6d745ff01d">
+   <rect x="194.725234" y="29.077969" width="502.2" height="304.92"/>
+  </clipPath>
+ </defs>
+</svg>

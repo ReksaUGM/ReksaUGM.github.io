@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reksa Surya Leksana — Data Science, Analytics & Quantitative Statistics Portfolio</title>
+  <meta name="description" content="Portfolio of Reksa Surya Leksana, Statistics undergraduate at Universitas Gadjah Mada specializing in statistical modeling, machine learning, deep sequence forecasting, geospatial analytics, and quantitative finance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --ink: #0f172a;
+      --ink-secondary: #334155;
+      --ink-muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --accent: #1d4ed8;
+      --accent-dark: #1e40af;
+      --accent-soft: #eff6ff;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --violet: #6d28d9;
+      --violet-soft: #f5f3ff;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.07), 0 4px 10px -6px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 24px 48px -12px rgba(15, 23, 42, 0.16);
+      --radius: 14px;
+      --radius-sm: 8px;
+      --max-w: 1180px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    /* Navigation */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(248, 250, 252, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 700;
+      font-size: 0.98rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: var(--ink);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.58rem 1.05rem;
+      border-radius: 9px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      font-family: inherit;
+    }
+    .btn-primary {
+      background: var(--ink);
+      color: #fff;
+    }
+    .btn-primary:hover {
+      background: var(--accent);
+      transform: translateY(-1px);
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+    .btn-secondary:hover {
+      border-color: var(--ink);
+      background: var(--surface-subtle);
+    }
+    .btn-ghost {
+      background: transparent;
+      color: var(--accent);
+      padding: 0.45rem 0.75rem;
+    }
+    .btn-ghost:hover { background: var(--accent-soft); }
+
+    /* Container & Sections */
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    section { padding: 3.75rem 0; }
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+    .section-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+    .section-title {
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+    }
+    .section-sub {
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+      max-width: 640px;
+      margin-top: 0.35rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4rem 0 2.75rem;
+      border-bottom: 1px solid var(--border);
+      background:
+        radial-gradient(800px 360px at 88% -10%, rgba(29, 78, 216, 0.08), transparent 60%),
+        radial-gradient(600px 300px at 10% 0%, rgba(5, 150, 105, 0.06), transparent 60%),
+        var(--bg);
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.38rem 0.85rem;
+      border-radius: 999px;
+      background: var(--emerald-soft);
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.22);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.2vw, 3.1rem);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1.1;
+      margin-bottom: 0.85rem;
+    }
+    .hero-role {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      margin-bottom: 0.95rem;
+    }
+    .hero-desc {
+      font-size: 0.98rem;
+      color: var(--ink-muted);
+      max-width: 620px;
+      margin-bottom: 1.6rem;
+    }
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+    }
+
+    /* Hero KPI Panel */
+    .kpi-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.9rem;
+    }
+    .kpi-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.95rem;
+    }
+    .kpi-value {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+    .kpi-label {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      margin-top: 0.22rem;
+      line-height: 1.35;
+    }
+    .kpi-card.highlight {
+      background: var(--accent-soft);
+      border-color: #bfdbfe;
+    }
+    .kpi-card.highlight .kpi-value { color: var(--accent-dark); }
+
+    /* Filter Tabs */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.65rem;
+    }
+    .filter-btn {
+      padding: 0.48rem 0.95rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      font-family: inherit;
+    }
+    .filter-btn:hover { border-color: var(--ink); color: var(--ink); }
+    .filter-btn.active {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    /* Project Cards */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.35rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+    .card.hidden { display: none; }
+
+    .card-media {
+      position: relative;
+      height: 168px;
+      background: var(--surface-subtle);
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      transition: transform 0.25s ease;
+    }
+    .card:hover .card-media img { transform: scale(1.03); }
+    .card-media.contain img {
+      object-fit: contain;
+      padding: 0.65rem;
+      background: #fff;
+    }
+
+    /* Architectural Stat Header for Code/NDA Cards */
+    .card-arch {
+      height: 168px;
+      padding: 1.15rem 1.2rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f8fafc;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+    .card-arch::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255,255,255,0.08) 1px, transparent 1px);
+      background-size: 16px 16px;
+      pointer-events: none;
+    }
+    .card-arch.theme-blue { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); }
+    .card-arch.theme-teal { background: linear-gradient(135deg, #0f172a 0%, #065f46 100%); }
+    .card-arch.theme-violet { background: linear-gradient(135deg, #0f172a 0%, #4c1d95 100%); }
+    .card-arch-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+    .arch-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.2rem 0.5rem;
+      border-radius: 6px;
+    }
+    .arch-big {
+      position: relative;
+      z-index: 1;
+    }
+    .arch-big-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+    .arch-big-cap {
+      font-size: 0.78rem;
+      color: #cbd5e1;
+      margin-top: 0.2rem;
+    }
+
+    .badge-overlay {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 2;
+      padding: 0.24rem 0.58rem;
+      border-radius: 6px;
+      font-size: 0.71rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      backdrop-filter: blur(6px);
+    }
+    .badge-gold { background: rgba(254, 243, 199, 0.96); color: #92400e; border: 1px solid #fcd34d; }
+    .badge-blue { background: rgba(239, 246, 255, 0.95); color: #1e40af; border: 1px solid #bfdbfe; }
+    .badge-emerald { background: rgba(236, 253, 245, 0.95); color: #065f46; border: 1px solid #a7f3d0; }
+    .badge-violet { background: rgba(245, 243, 255, 0.95); color: #5b21b6; border: 1px solid #ddd6fe; }
+
+    .card-body {
+      padding: 1.15rem 1.2rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-bottom: 0.45rem;
+    }
+    .card-cat {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+    }
+    .card-title {
+      font-size: 1.02rem;
+      font-weight: 700;
+      line-height: 1.32;
+      letter-spacing: -0.015em;
+      margin-bottom: 0.55rem;
+      color: var(--ink);
+    }
+    .card-summary {
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+      margin-bottom: 0.9rem;
+      flex: 1;
+    }
+    .metrics-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.85rem;
+    }
+    .metric-chip {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.24rem 0.52rem;
+      border-radius: 6px;
+      background: var(--surface-subtle);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    .tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-bottom: 1rem;
+    }
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 0.16rem 0.48rem;
+      border-radius: 5px;
+    }
+    .card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-top: 0.8rem;
+      border-top: 1px solid var(--border);
+    }
+    .card-actions .btn {
+      font-size: 0.8rem;
+      padding: 0.45rem 0.78rem;
+    }
+
+    /* Visual Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+    .gallery-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .gallery-item:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+    .gallery-thumb {
+      height: 195px;
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 0.5rem;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+    .gallery-thumb img {
+      max-height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+    }
+    .gallery-caption {
+      padding: 0.85rem 1rem;
+    }
+    .gallery-caption h4 {
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+    }
+    .gallery-caption p {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    /* Additional Works */
+    .extra-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+    .extra-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.25rem;
+    }
+    .extra-card h4 {
+      font-size: 0.94rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+    .extra-card p {
+      font-size: 0.84rem;
+      color: var(--ink-secondary);
+      margin-bottom: 0.65rem;
+    }
+
+    /* Experience & Skills */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1.75rem;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+    }
+    .panel h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 1.1rem;
+      letter-spacing: -0.015em;
+    }
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 1.05rem;
+    }
+    .tl-item {
+      padding-left: 1rem;
+      border-left: 2px solid var(--border-strong);
+    }
+    .tl-item.accent { border-left-color: var(--accent); }
+    .tl-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.35rem;
+      margin-bottom: 0.15rem;
+    }
+    .tl-role { font-size: 0.92rem; font-weight: 700; }
+    .tl-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+    }
+    .tl-org { font-size: 0.83rem; font-weight: 600; color: var(--accent); margin-bottom: 0.2rem; }
+    .tl-desc { font-size: 0.83rem; color: var(--ink-secondary); }
+
+    .skill-group { margin-bottom: 1rem; }
+    .skill-group:last-child { margin-bottom: 0; }
+    .skill-group-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.45rem;
+    }
+    .skill-pills { display: flex; flex-wrap: wrap; gap: 0.42rem; }
+    .skill-pill {
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.3rem 0.65rem;
+      border-radius: 7px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--ink);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--surface);
+      border-radius: 16px;
+      max-width: 820px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
+    }
+    .modal-header {
+      position: sticky;
+      top: 0;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      padding: 1.15rem 1.4rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .modal-close {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      font-size: 1.15rem;
+      cursor: pointer;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+    .modal-close:hover { background: var(--ink); color: #fff; }
+    .modal-body { padding: 1.35rem 1.4rem 1.6rem; }
+    .modal-img-wrap {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.6rem;
+      margin-bottom: 1.1rem;
+      text-align: center;
+    }
+    .modal-img-wrap img {
+      margin: 0 auto;
+      max-height: 440px;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+    .modal-section-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin: 1rem 0 0.4rem;
+    }
+    .modal-list {
+      padding-left: 1.15rem;
+      color: var(--ink-secondary);
+      font-size: 0.9rem;
+    }
+    .modal-list li { margin-bottom: 0.42rem; }
+    .modal-note {
+      margin-top: 1rem;
+      padding: 0.75rem 0.95rem;
+      border-radius: 8px;
+      background: var(--amber-soft);
+      border: 1px solid #fde68a;
+      color: #78350f;
+      font-size: 0.82rem;
+    }
+    .modal-footer {
+      margin-top: 1.3rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 2.5rem 0;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.25rem;
+    }
+    .footer-note {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      max-width: 640px;
+      margin-top: 0.4rem;
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid, .two-col { grid-template-columns: 1fr; }
+      .projects-grid, .gallery-grid, .extra-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .projects-grid, .gallery-grid, .extra-grid { grid-template-columns: 1fr; }
+      .kpi-panel { grid-template-columns: 1fr 1fr; }
+      section { padding: 2.75rem 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">RS</span>
+        <span>Reksa Surya Leksana</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#gallery">Visuals</a>
+        <a href="#background">Experience &amp; Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-secondary" href="https://github.com/ReksaUGM" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/reksa-surya/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        Available for Data Analytics, Data Science, Quant &amp; Data Engineering Internships (Feb – Jun 2027)
+      </div>
+      <div class="hero-grid">
+        <div>
+          <h1>Data Science, Analytics &amp; Quantitative Statistics</h1>
+          <p class="hero-role">Reksa Surya Leksana · B.Sc. Statistics Undergraduate, Universitas Gadjah Mada (GPA 3.51 / 4.00)</p>
+          <p class="hero-desc">
+            I turn messy real-world datasets into rigorously audited models, spatial diagnostics, and decision-ready pipelines—spanning survival &amp; geospatial analytics at Diskominfosan Yogyakarta, Polars/PyTorch/GBDT competition ensembles, quantitative portfolio optimization, and full-English statistical storytelling.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">Explore 12 Case Studies ↓</a>
+            <a class="btn btn-secondary" href="https://github.com/ReksaUGM/ReksaUGM.github.io" target="_blank" rel="noopener">Browse GitHub Repository</a>
+            <a class="btn btn-secondary" href="mailto:reksasuryal@gmail.com">reksasuryal@gmail.com</a>
+          </div>
+        </div>
+        <div class="kpi-panel" aria-label="Key highlights">
+          <div class="kpi-card highlight">
+            <div class="kpi-value">0.9913</div>
+            <div class="kpi-label">OOF Macro F1 · SigLIP2 + 5-Fold Stacking (26.5K images, BDC 2026)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">4th Place</div>
+            <div class="kpi-label">National Finalist · RASIO 10.0 UNPAD (Full-English Competition)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">0.9859 R²</div>
+            <div class="kpi-label">Highway Traffic LSTM Forecast (48K hourly rows, −60.5% rush-hour MAE)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">34,790</div>
+            <div class="kpi-label">Clinical Trials Scraped &amp; Modeled via Headless Selenium + SMOTE ML</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Curated Portfolio</div>
+          <h2 class="section-title">Featured Projects &amp; Research Studies</h2>
+          <p class="section-sub">Click any card for an executive breakdown or jump straight to the cleaned GitHub folder, methodology README, and executed Jupyter notebooks.</p>
+        </div>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="Filter projects by track">
+        <button class="filter-btn active" data-filter="all">All Projects (12)</button>
+        <button class="filter-btn" data-filter="analytics">Analytics &amp; Geospatial (3)</button>
+        <button class="filter-btn" data-filter="ml">ML &amp; Deep Learning (4)</button>
+        <button class="filter-btn" data-filter="quant">Quant &amp; Econometrics (3)</button>
+        <button class="filter-btn" data-filter="eng">Data Eng &amp; NLP (2)</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Visual Gallery -->
+  <section id="gallery" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Visual Proof</div>
+          <h2 class="section-title">Selected Charts, Maps &amp; Finalist Infographic</h2>
+          <p class="section-sub">All figures below are generated directly from public open data or executed experimental notebooks. Click any visual to enlarge.</p>
+        </div>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- Additional Technical Works -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Additional Works</div>
+          <h2 class="section-title">Specialized Statistical &amp; Modeling Studies</h2>
+        </div>
+      </div>
+      <div class="extra-grid">
+        <div class="extra-card">
+          <h4>From-Scratch 3-CNN Ensemble (Natural Scene Classification)</h4>
+          <p>Trained a weighted ensemble of SceneDenseNet, InceptionSceneCNN (label-aware augmentation), and ResNetLite (Cutout) with 5× TTA from scratch in TensorFlow/Keras on 8,013 images.</p>
+          <div class="metrics-row">
+            <span class="metric-chip">97% Test Acc</span>
+            <span class="metric-chip">0.97 Macro F1</span>
+            <span class="metric-chip">TensorFlow</span>
+          </div>
+        </div>
+        <div class="extra-card">
+          <h4>Dengue Clinical Hematology &amp; Serological Accuracy (Dhaka)</h4>
+          <p>Bilingual R/Python (<code>rpy2</code>) biostatistical study on 1,000 Dhaka patients using Multiple Logistic Regression, Modified Poisson Regression (aPR 0.92–1.87), and exact McNemar diagnostic test comparison.</p>
+          <div class="metrics-row">
+            <span class="metric-chip">AUC 0.998</span>
+            <span class="metric-chip">NS1|IgM Sens 1.00</span>
+            <span class="metric-chip">p = 4.83e-9</span>
+          </div>
+        </div>
+        <div class="extra-card">
+          <h4>Bayesian Logistic Regression Replication (Gelman et al., 2008)</h4>
+          <p>Solo Bayesian inference project replicating weakly informative Cauchy priors under complete separation with sensitivity grids, marginal posteriors, and Posterior Predictive Checks.</p>
+          <div class="metrics-row">
+            <span class="metric-chip">Cauchy Prior</span>
+            <span class="metric-chip">PPC Validated</span>
+            <span class="metric-chip">Bayesian Stats</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Skills -->
+  <section id="background" style="background: var(--surface); border-top: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Background</div>
+          <h2 class="section-title">Experience, Credentials &amp; Technical Stack</h2>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>Experience &amp; Leadership</h3>
+          <div class="timeline">
+            <div class="tl-item accent">
+              <div class="tl-top">
+                <span class="tl-role">Laboratory Assistant — Statistical Computing (IUP)</span>
+                <span class="tl-date">Sep – Dec 2026</span>
+              </div>
+              <div class="tl-org">Department of Mathematics, FMIPA Universitas Gadjah Mada</div>
+              <p class="tl-desc">Instructed International Undergraduate Program (IUP) classes entirely in English across statistical programming, data wrangling, numerical computation, and simulation workflows.</p>
+            </div>
+            <div class="tl-item accent">
+              <div class="tl-top">
+                <span class="tl-role">Data &amp; Statistics Intern — Information Systems &amp; Statistics Division</span>
+                <span class="tl-date">Jun – Jul 2026</span>
+              </div>
+              <div class="tl-org">Diskominfosan Kota Yogyakarta</div>
+              <p class="tl-desc">Audited municipal sectoral datasets, delivered open-data spatial health visualizations for Portal Data Kota Yogyakarta, and authored a 65-page survival, spatial, and forecasting evaluation of JSS citizen service logs.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-top">
+                <span class="tl-role">Lead Laboratory Assistant — Data Exploration &amp; Visualization</span>
+                <span class="tl-date">Feb – Jun 2026</span>
+              </div>
+              <div class="tl-org">Department of Mathematics, FMIPA Universitas Gadjah Mada</div>
+              <p class="tl-desc">Led the practicum assistant team, coordinated evaluation rubrics with lecturers, and mentored undergraduates in R-based EDA and visualization.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-top">
+                <span class="tl-role">Laboratory Assistant — Statistical Methods</span>
+                <span class="tl-date">Aug – Dec 2025</span>
+              </div>
+              <div class="tl-org">Department of Mathematics, FMIPA Universitas Gadjah Mada</div>
+              <p class="tl-desc">Facilitated statistical inference practicums and compiled structured course modules using real-world datasets.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-top">
+                <span class="tl-role">SEC Coordinator (KOMASTAGAMA) &amp; Sub-Coordinator (ANAVA #20)</span>
+                <span class="tl-date">2025 – 2026</span>
+              </div>
+              <div class="tl-org">Universitas Gadjah Mada Student Organizations</div>
+              <p class="tl-desc">Led competition mentoring for national Satria Data delegates and directed a 6-member university competition operations team (DataVers, ONS, KIS).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Technical Stack</h3>
+          <div class="skill-group">
+            <div class="skill-group-title">Programming &amp; Data Manipulation</div>
+            <div class="skill-pills">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">Polars</span>
+              <span class="skill-pill">Pandas</span>
+              <span class="skill-pill">NumPy</span>
+              <span class="skill-pill">SciPy</span>
+              <span class="skill-pill">R (Tidyverse)</span>
+              <span class="skill-pill">SQL</span>
+              <span class="skill-pill">LaTeX</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-title">Machine Learning, Deep Learning &amp; NLP</div>
+            <div class="skill-pills">
+              <span class="skill-pill">PyTorch</span>
+              <span class="skill-pill">TensorFlow / Keras</span>
+              <span class="skill-pill">Scikit-Learn</span>
+              <span class="skill-pill">CatBoost</span>
+              <span class="skill-pill">XGBoost</span>
+              <span class="skill-pill">LightGBM</span>
+              <span class="skill-pill">OpenCV</span>
+              <span class="skill-pill">Sastrawi NLP</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-title">Statistics, Spatial &amp; Quantitative Modeling</div>
+            <div class="skill-pills">
+              <span class="skill-pill">Survival Analysis (Cox PH, AFT)</span>
+              <span class="skill-pill">GeoPandas &amp; PySAL</span>
+              <span class="skill-pill">ARIMA / ETS / GARCH</span>
+              <span class="skill-pill">Markov-Switching</span>
+              <span class="skill-pill">MVO &amp; HRP Optimization</span>
+              <span class="skill-pill">Bayesian Inference</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-title">Data Engineering, BI &amp; Communication</div>
+            <div class="skill-pills">
+              <span class="skill-pill">Selenium (Headless Scraping)</span>
+              <span class="skill-pill">Tableau</span>
+              <span class="skill-pill">Power BI</span>
+              <span class="skill-pill">Microsoft Excel</span>
+              <span class="skill-pill">Git / GitHub</span>
+              <span class="skill-pill">English (Professional &amp; IUP Instruction)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="font-size: 1rem;">Reksa Surya Leksana</strong> · Sleman, Yogyakarta, Indonesia
+          <p class="footer-note">
+            Data Governance &amp; Research Ethics: Raw institutional exports from internship projects and unpublished academic manuscript code/PDFs are intentionally excluded from public distribution. All reported results are verified directly from executed experimental outputs.
+          </p>
+        </div>
+        <div class="nav-actions">
+          <a class="btn btn-secondary" href="mailto:reksasuryal@gmail.com">Email</a>
+          <a class="btn btn-secondary" href="https://github.com/ReksaUGM" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/reksa-surya/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail & Lightbox Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <div class="card-cat" id="modalCat"></div>
+          <h3 id="modalTitle" style="font-size: 1.18rem; margin-top: 0.2rem; line-height: 1.3;"></h3>
+          <div id="modalSubtitle" style="font-size: 0.82rem; color: var(--ink-muted); margin-top: 0.2rem;"></div>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    const REPO_BASE = "https://github.com/ReksaUGM/ReksaUGM.github.io/tree/main/projects/";
+
+    const PROJECTS = [
+      {
+        id: "01-jss-municipal-complaint-analytics",
+        category: "analytics",
+        categoryLabel: "Analytics & Geospatial",
+        date: "Jun – Oct 2026",
+        role: "Solo Internship Study · Diskominfosan Kota Yogyakarta",
+        title: "Jogja Smart Service (JSS) Public Complaint Operations Analytics",
+        badge: { text: "Internship Research · NDA-Safe", cls: "badge-emerald" },
+        arch: { theme: "theme-teal", code: "SURVIVAL · SPATIAL · ETS", big: "14,920", cap: "Audited Multi-Year Public Service Records" },
+        summary: "End-to-end data audit, survival modeling, spatial hotspot diagnostics, and rolling-origin demand forecasting across 8 years of municipal citizen service records.",
+        metrics: ["Cox C-index 0.701", "Moran's I 0.485", "204 DBSCAN Clusters", "ETS 94.9% CI"],
+        tags: ["Python", "Lifelines", "PySAL", "DBSCAN", "ETS / SARIMA"],
+        bullets: [
+          "Data Quality Audit: Isolated 5 administrative bulk-closing dates and 589 (3.9%) default City Hall geocoding artifacts before modeling.",
+          "Survival Analysis (N = 7,661): Kaplan-Meier median resolution 4.51 days, Log-Rank χ² = 3,790.2 (p < 0.001), 35-covariate reporter-clustered Cox PH (C-index = 0.701), and Log-Logistic AFT (AIC = 47,226.8).",
+          "Geospatial Analytics (N = 10,233): Global Moran's I for density (0.163, p = 0.027) and delay index (0.485, p = 0.001), LISA, BH-FDR Getis-Ord Gi*, KDE (50m), DBSCAN (204 PJU clusters), and 500-rep spatial permutation test (6.7% vs. 4.4% chance, p = 0.002).",
+          "Forecasting (54 months, 13-fold rolling-origin CV, h = 12m): Mean MAE 29.4 / MAPE 15.2%, ETS MAE 33.8 / MAPE 16.8% with 94.9% 95%-CI empirical coverage."
+        ],
+        note: "Governance Note: While complaint summaries are displayed publicly on JSS, raw institutional CSV exports are omitted in compliance with internship NDA standards."
+      },
+      {
+        id: "11-rasio-seaflow-asean-logistics",
+        category: "analytics",
+        categoryLabel: "Analytics & Storytelling",
+        date: "Oct 2026",
+        role: "Team Project · RASIO 10.0 UNPAD",
+        title: "sea-flow: ASEAN Flood-Resilient Food Logistics Network",
+        badge: { text: "National Finalist · 4th Place · Full English", cls: "badge-gold" },
+        image: "assets/img/seaflow_rasio10.jpeg",
+        summary: "4th Place National Finalist in a full-English university competition—integrating 5 global databases and K-Means clustering to design flood-resilient ASEAN food logistics corridors.",
+        metrics: ["4th Place Nationally", "100% English Defense", "8 ASEAN Nations", "K-Means Risk Tiers"],
+        tags: ["Python", "K-Means", "Data Storytelling", "World Bank / FAOSTAT"],
+        bullets: [
+          "Finished 4th Place Overall as a National Finalist in RASIO 10.0 (Universitas Padjadjaran), authoring the visual story and presenting final-round defense & Q&A entirely in English.",
+          "Harmonized multi-source macroeconomic, climate-hazard, and food trade datasets from World Bank, OWID, FAOSTAT, ADB, and AHA Centre across 8 ASEAN countries.",
+          "Segmented national flood-exposure and supply vulnerability tiers via K-Means clustering to propose an AI/IoT dynamic routing architecture (sea-flow)."
+        ]
+      },
+      {
+        id: "03-bdc-siglip2-waste-classification",
+        category: "ml",
+        categoryLabel: "Computer Vision & ML",
+        date: "Jul 2026",
+        role: "UGM Team · Satria Data BDC 2026",
+        title: "Large-Scale Solid Waste Image Classification via SigLIP2 & Stacking",
+        badge: { text: "0.9913 OOF Macro F1", cls: "badge-blue" },
+        image: "assets/img/bdc_confusion_matrix.png",
+        contain: true,
+        summary: "GPU-accelerated transfer learning and 5-fold stratified stacking on 26,527 waste images using Google SigLIP2 SO400M embeddings, LightGBM, XGBoost, and MLP.",
+        metrics: ["0.9913 Macro F1", "26,527 Train Images", "SigLIP2 SO400M", "5-Fold Stacking"],
+        tags: ["PyTorch", "SigLIP2", "XGBoost", "LightGBM", "MLP"],
+        bullets: [
+          "Extracted 1,152-dimensional semantic representations across 26,527 training and 1,458 test images (Organic, Recyclable, Electronic) using Google SigLIP2 SO400M (428M params) on Tesla T4 GPU.",
+          "Applied L2 normalization + StandardScaler and trained 5-fold stratified base models: LightGBM (0.9871 ± 0.0011), XGBoost (0.9875 ± 0.0010), and MLP (0.9911 ± 0.0006).",
+          "Combined out-of-fold probabilities with a Logistic Regression meta-learner achieving 0.9913 OOF Macro F1 (Electronic 1.00, Recyclable 0.99, Organic 0.99)."
+        ]
+      },
+      {
+        id: "02-datavidia-logistics-meta-stacking",
+        category: "ml",
+        categoryLabel: "Tabular ML & Polars",
+        date: "Nov 2026",
+        role: "Team Pemburu Suki Liar · Datavidia 11.0 ITB (Task 1)",
+        title: "Multi-Table Relational Logistics Anomaly Detection & Meta-Stacking",
+        badge: { text: "9 Relational Tables · Polars", cls: "badge-blue" },
+        arch: { theme: "theme-blue", code: "POLARS · PYTORCH · GBDT", big: "0.5909", cap: "OOF Macro F1 · 7-Class Shipment Anomalies" },
+        summary: "High-speed Polars relational ETL across 9 logistics tables paired with leak-free inner-OOF target encoding and two-stage CatBoost, XGBoost, LightGBM, and Tabular ResNet stacking.",
+        metrics: ["9 Relational Tables", "0.5909 OOF F1", "Tabular ResNet", "OOF Threshold Opt"],
+        tags: ["Polars", "PyTorch", "CatBoost", "XGBoost", "LightGBM"],
+        bullets: [
+          "Processed 9 relational logistics tables with Polars to construct parcel trajectory aggregates and Return-to-Origin (RTO) behavioral indicators.",
+          "Implemented nested inner-OOF multi-granularity target encoding to capture high-cardinality hub and route interactions without leakage.",
+          "Built a 2-stage regime-aware meta-stacker combining CatBoost D8, XGBoost D8, LightGBM, and PyTorch Tabular ResNet (Entity Embeddings) with leak-free OOF threshold calibration (0.5874 OOF / 0.5829 LB in v5 → 0.5909 OOF in v6 → v7)."
+        ]
+      },
+      {
+        id: "05-highway-traffic-lstm-forecasting",
+        category: "ml",
+        categoryLabel: "Deep Time-Series",
+        date: "Oct – Dec 2026",
+        role: "Team Project · Deep Learning, UGM",
+        title: "Multi-Horizon Highway Traffic Volume Forecasting (RNN, GRU, LSTM)",
+        badge: { text: "R² 0.9859 · −60.5% Rush MAE", cls: "badge-blue" },
+        image: "assets/img/traffic_lstm_forecast.png",
+        contain: true,
+        summary: "Anti-leakage sequence forecasting across 48,204 hourly UCI Metro Interstate records with >3h outage segmentation, cyclical encoding, and 11 benchmarked baseline & deep models.",
+        metrics: ["R² = 0.9859", "MAE 163.37", "−23.1% RMSE vs Ridge", "h=24h R² 0.9474"],
+        tags: ["TensorFlow / Keras", "LSTM", "GRU", "Ridge", "Time Series"],
+        bullets: [
+          "Enforced strict chronological 70/15/15 splitting and segmented >3h sensor outages (7,386 missing hours isolated before sliding-window creation) to eliminate synthetic cross-gap leakage.",
+          "Benchmarked Naive, Seasonal Naive (24h), and Ridge baselines against 8 SimpleRNN, GRU, and LSTM configurations.",
+          "Optimal 32-unit LSTM (T=6h, Adam) reached Test MAE 163.37, RMSE 235.22, R² 0.9859, and sMAPE 7.44% in 30.06s CPU—cutting 06:00 rush-hour MAE by 60.51% and 24h multi-step MAE by 38.73% vs. Ridge."
+        ]
+      },
+      {
+        id: "07-idx30-portfolio-mvo-vs-hrp",
+        category: "quant",
+        categoryLabel: "Quantitative Finance",
+        date: "Oct 2026",
+        role: "Solo Quantitative Study · UGM",
+        title: "IDX30 Equity Portfolio Optimization: MVO vs. HRP vs. Minimum Variance",
+        badge: { text: "Solo Quant · Indonesian Equities", cls: "badge-violet" },
+        image: "assets/img/idx30_oos_return.png",
+        contain: true,
+        summary: "Empirical buy-and-hold stress test of 10 IDX30 blue-chip equities with time-weighted BI-Rate calibration (5.74%) during the −29.79% IHSG 2026 downturn.",
+        metrics: ["MVO −2.67% vs IHSG −29.8%", "HRP Turnover 18.3%", "HRP 95% VaR 2.26%", "888 Trading Days"],
+        tags: ["Python", "SciPy", "yfinance", "HRP", "Risk Management"],
+        bullets: [
+          "Built automated 6-rule data quality validation over 888 adjusted daily trading sessions (Jan 2023 – Sep 2026) and computed a time-weighted Bank Indonesia BI-Rate risk-free rate (5.74% p.a.).",
+          "Optimized constrained allocations (30% single-stock cap) across 711 in-sample days and evaluated 176 bearish out-of-sample days (IHSG −29.79%).",
+          "MVO led cumulative return (−2.67% vs. −29.79% IHSG and −11.19% Equal-Weight), whereas HRP proved 4.8× more stable (18.3% vs. 87.3% half-sample turnover) with the lowest volatility (25.67%), VaR 95% (2.26%), and max drawdown (−31.11%)."
+        ]
+      },
+      {
+        id: "06-crypto-regime-switching-forecast",
+        category: "quant",
+        categoryLabel: "Econometrics & ML",
+        date: "Sep – Dec 2026",
+        role: "Solo Undergraduate Thesis Study (TA1) · UGM",
+        title: "Hybrid Regime-Switching Crypto Forecasting (Markov-Switching + RF)",
+        badge: { text: "Solo Thesis Study · Zero Look-Ahead", cls: "badge-violet" },
+        image: "assets/img/ta1_prob_rezim.png",
+        contain: true,
+        summary: "Strictly causal expanding-window rolling-origin backtest over 3,265 BTC & ETH daily log-returns testing 8 econometric, hybrid Random Forest, and Markov placebo models.",
+        metrics: ["1,439 OOS Days", "σ2/σ1 = 3.20× BTC", "DM-HLN (HAC)", "8 Models + Placebo"],
+        tags: ["Python", "Statsmodels", "Markov-Switching", "Random Forest", "HAC Tests"],
+        bullets: [
+          "Evaluated 3,265 daily BTC and ETH log-returns (2018–2026) under a strictly causal expanding-window design (1,439 OOS days, 2023–2026) using real-time filtered Hamilton probabilities.",
+          "Identified strong volatility regime separation (σ2/σ1 = 3.20× for BTC; 2.68× for ETH) and tested 8 architectures including Random Walk, ARMA, GARCH(1,1), Global RF, RF+Regime, Hard/Soft Split RF, and a 20-rep Markov Placebo.",
+          "Using Diebold–Mariano HLN (Newey-West HAC) and Pesaran–Timmermann tests, showed that passing regime probability as a feature (M5) improved RMSE and directional accuracy (50.52% vs. 49.20% BTC; 52.19% vs. 50.80% ETH) while avoiding hard-split variance inflation."
+        ]
+      },
+      {
+        id: "09-clinicaltrials-selenium-ml",
+        category: "eng",
+        categoryLabel: "Data Engineering & ML",
+        date: "Apr 2026",
+        role: "Team Project · Statistical Computing II, UGM",
+        title: "ClinicalTrials.gov Selenium Web Scraping & Trial Termination ML",
+        badge: { text: "No-API Angular Scraper · 34.8K Trials", cls: "badge-blue" },
+        arch: { theme: "theme-blue", code: "SELENIUM · SMOTE · GBDT", big: "8,506 → 34.8K", cap: "100% Extraction Success · Clinical Studies" },
+        summary: "Headless Chrome Selenium scraper parsing dynamic Angular DOM tags without API access, feeding a leak-free imbalanced ML pipeline predicting early clinical trial termination.",
+        metrics: ["8,506/8,506 Scraped", "34,790 Merged Rows", "GB F1 0.6856", "XGB F1 0.6829"],
+        tags: ["Selenium", "Python", "Pandas", "SMOTE", "XGBoost", "CatBoost"],
+        bullets: [
+          "Engineered a headless Selenium Chrome scraper parsing dynamic Angular custom tags (<ctg-enum-value>, <ctg-outcomes>, etc.) with 100% success across 8,506 studies (19 structured columns), merged into 34,790 trials (83% Completed / 17% Terminated).",
+          "Engineered 6 domain predictors (duration_months, start_year, log_enrollment, secondary_outcome_ratio, is_multinational, phase_ordinal) and refactored preprocessing into a leak-free split → train-only imputation → train-only SMOTE → scaling pipeline.",
+          "Benchmarked classifiers via 5-fold Stratified CV on 27.8K train / 7.0K test splits: Gradient Boosting led with 0.6856 Test Macro F1 (CV 0.6844), followed by XGBoost (0.6829) and Random Forest (0.6804)."
+        ]
+      },
+      {
+        id: "04-datavidia-bitemporal-satellite-dl",
+        category: "ml",
+        categoryLabel: "Computer Vision (From Scratch)",
+        date: "Nov 2026",
+        role: "Team Pemburu Suki Liar · Datavidia 11.0 ITB (Task 2)",
+        title: "Multimodal Bitemporal Satellite Disaster Classification from Scratch",
+        badge: { text: "Zero Pretrained Weights", cls: "badge-blue" },
+        arch: { theme: "theme-violet", code: "SIMSIAM · 6-CH RESNET · GBDT", big: "3,180 Pairs", cap: "1024×1024 Bitemporal Satellite Imagery" },
+        summary: "End-to-end multimodal pipeline trained 100% from scratch in PyTorch combining ORB+RANSAC alignment, Siamese SimSiam SSL, 6-channel Bitemporal ResNet (4× TTA), and 15 GBDT models.",
+        metrics: ["Zero Pretrained Weights", "Siamese SimSiam", "40 Physical Features", "45/55 Multimodal Blend"],
+        tags: ["PyTorch", "OpenCV", "SimSiam", "CatBoost", "LightGBM"],
+        bullets: [
+          "Aligned 3,180 pre/post 1024×1024 satellite image pairs via ORB + RANSAC homography and LAB calibration, extracting 40 physical radiometric, edge, Gini, and radial-decay damage descriptors.",
+          "Trained a Self-Supervised Siamese SimSiam + Spatial Change Decoder from scratch in PyTorch, compressing embeddings with 64-dim TruncatedSVD and discovering pseudo-anchors via GMM + Hungarian matching.",
+          "Blended (45/55) an end-to-end 6-channel Bitemporal ResNet (4× TTA) with a 15-model 5-fold CatBoost/LightGBM/ExtraTrees ensemble plus prior calibration."
+        ]
+      },
+      {
+        id: "08-rmt-cluster-swarm-portfolio-us",
+        category: "quant",
+        categoryLabel: "Quant Research Manuscript",
+        date: "Oct – Dec 2026",
+        role: "Co-Authored Manuscript (with Dr. Abdurakhman et al.) · UGM",
+        title: "RMT-Denoised Cluster-Constrained Portfolio Optimization (Swarm AI)",
+        badge: { text: "Unpublished Manuscript Summary", cls: "badge-violet" },
+        arch: { theme: "theme-violet", code: "RMT DENOISING · GWO / WOA / HHO / MRFO", big: "−55% to −60%", cap: "Cross-Run Sharpe Variance Reduction (p < 0.001)" },
+        summary: "Co-authored U.S. equities study combining Marchenko–Pastur RMT denoising and 35% cluster caps inside 4 swarm metaheuristics across 30 runs × 10K evaluations.",
+        metrics: ["55 U.S. Equities", "Brown-Forsythe p<0.001", "SD Ratio 0.40–0.45", "Spread ~0.7 → <0.2"],
+        tags: ["Python", "RMT Denoising", "Swarm Metaheuristics", "Ledoit-Wolf"],
+        bullets: [
+          "Applied Marchenko–Pastur RMT eigenvalue denoising and k-means correlation clustering (k = 4 across 60 configs) on 55 U.S. equities + GLD/SPY across two out-of-sample regimes (2020–2026).",
+          "Enforced a 35% maximum cluster-weight cap via an iterative repair operator across GWO, WOA, HHO, and MRFO (30 independent runs × 10,000 evaluations).",
+          "Validated via Holm-corrected Jobson–Korkie–Memmel, Ledoit–Wolf, and Brown–Forsythe tests (p < 0.001): cut Sharpe SD by 55–60% and compressed inter-algorithm Sharpe spread from ~0.7 to <0.2 in OOS2; isolated LLY ablation (−0.96 Sharpe)."
+        ],
+        note: "Publication Ethics Note: Because this work is an unpublished research manuscript prepared for journal submission, only the executive methodology and verified results are shared publicly."
+      },
+      {
+        id: "10-cnbc-financial-sentiment-nlp",
+        category: "eng",
+        categoryLabel: "NLP & Text Mining",
+        date: "Jun 2026",
+        role: "Solo Capstone · Data Mining Practicum, UGM",
+        title: "Indonesian Financial News Sentiment Analysis Pipeline (CNBC)",
+        badge: { text: "Solo NLP · 7,808 Headlines", cls: "badge-blue" },
+        arch: { theme: "theme-teal", code: "SASTRAWI · TF-IDF · VOTING ENSEMBLE", big: "0.72 Macro F1", cap: "73% Accuracy across 1,950 Held-Out Headlines" },
+        summary: "Bahasa Indonesia financial NLP pipeline featuring slang normalization, Sastrawi stemming, 7,935 TF-IDF bigrams, 7 models, and Kruskal–Wallis validation.",
+        metrics: ["7,808 Headlines", "73% Test Acc", "0.72 Macro F1", "Neg 0.77 / Pos 0.76"],
+        tags: ["Python", "Sastrawi", "TF-IDF", "Scikit-Learn", "Kruskal-Wallis"],
+        bullets: [
+          "Built a domain-adapted Bahasa Indonesia NLP preprocessing pipeline over 7,808 labeled CNBC Indonesia financial headlines (Q1 2024 – Q1 2025) with financial slang dictionary, 2-stage stopword removal, and Sastrawi stemming.",
+          "Engineered 7,935 sublinear TF-IDF unigram/bigram features and benchmarked 7 classifiers (NB, LR, LinearSVC, DT, RF, GB, Voting Ensemble) via 5-fold CV and Kruskal–Wallis significance testing.",
+          "Voting Ensemble achieved 73% Accuracy and 0.72 Macro F1 on 1,950 held-out headlines (Negative F1 0.77, Positive F1 0.76)."
+        ]
+      },
+      {
+        id: "12-yogyakarta-public-health-opendata",
+        category: "analytics",
+        categoryLabel: "Open-Data BI & Spatial",
+        date: "Jun – Jul 2026",
+        role: "Internship Deliverable · Diskominfosan Kota Yogyakarta",
+        title: "Yogyakarta Public Health Open-Data Analytics & Risk Zoning Maps",
+        badge: { text: "100% Public Open Data", cls: "badge-emerald" },
+        image: "assets/img/kp_health_kmeans_map.svg",
+        contain: true,
+        summary: "Citizen-facing public health analytics built strictly from dataset.jogjakota.go.id covering healthcare facility ratios, anomaly auditing, DBD choropleths, and K-Means risk zoning.",
+        metrics: ["14 Kemantren", "GeoJSON Maps", "Z-Score & IQR Audit", "K-Means Risk Zoning"],
+        tags: ["Python", "GeoPandas", "Shapefile", "K-Means", "Data Viz"],
+        bullets: [
+          "Analyzed municipal healthcare facility ratios per 10,000 residents across all 14 Kemantren using 100% public Open Data (dataset.jogjakota.go.id).",
+          "Flagged regional capacity disparities via Z-score and IQR outlier diagnostics and mapped Top-10 clinical diagnoses and Dengue (DBD) incidence using GeoJSON/Shapefile choropleths.",
+          "Clustered sub-districts into public-health intervention zones using Elbow/Silhouette-validated K-Means clustering."
+        ]
+      }
+    ];
+
+    const GALLERY = [
+      {
+        src: "assets/img/seaflow_rasio10.jpeg",
+        title: "sea-flow: ASEAN Flood-Resilient Food Logistics",
+        caption: "RASIO 10.0 UNPAD — National Finalist (4th Place, Full-English Competition)"
+      },
+      {
+        src: "assets/img/idx30_oos_return.png",
+        title: "IDX30 Out-of-Sample Stress Test (Jan – Sep 2026)",
+        caption: "MVO (−2.67%) & HRP (−14.32%) vs. IHSG (−29.79%) across 176 bearish trading days"
+      },
+      {
+        src: "assets/img/traffic_hourly_mae.png",
+        title: "Highway Traffic LSTM Residual & Hourly MAE Profile",
+        caption: "32-unit LSTM cuts 06:00 rush-hour MAE by 60.51% vs. Ridge baseline"
+      },
+      {
+        src: "assets/img/ta1_prob_rezim.png",
+        title: "Causal Hamilton Volatility Regime Probabilities (BTC & ETH)",
+        caption: "Undergraduate Thesis (TA1) — Real-time filtered 2-state Markov-Switching regimes"
+      },
+      {
+        src: "assets/img/bdc_confusion_matrix.png",
+        title: "Satria Data BDC 2026 — SigLIP2 Stacking Confusion Matrix",
+        caption: "0.9913 5-Fold OOF Macro F1 across 26,527 solid waste images"
+      },
+      {
+        src: "assets/img/kp_health_kmeans_map.svg",
+        title: "Yogyakarta Public Health K-Means Disease Risk Zoning",
+        caption: "100% Public Open Data (dataset.jogjakota.go.id) · Diskominfosan Internship"
+      }
+    ];
+
+    const grid = document.getElementById("projectsGrid");
+    const galleryGrid = document.getElementById("galleryGrid");
+    const modalBackdrop = document.getElementById("modalBackdrop");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalCat = document.getElementById("modalCat");
+    const modalSubtitle = document.getElementById("modalSubtitle");
+    const modalBody = document.getElementById("modalBody");
+
+    function renderProjects() {
+      grid.innerHTML = PROJECTS.map((p, idx) => {
+        const mediaHtml = p.image
+          ? `<div class="card-media ${p.contain ? 'contain' : ''}" data-open="${idx}">
+               ${p.badge ? `<span class="badge-overlay ${p.badge.cls}">${p.badge.text}</span>` : ''}
+               <img src="${p.image}" alt="${p.title}" loading="lazy" />
+             </div>`
+          : `<div class="card-arch ${p.arch.theme}" data-open="${idx}">
+               <div class="card-arch-top">
+                 <span class="badge-overlay ${p.badge.cls}" style="position:static;">${p.badge.text}</span>
+                 <span class="arch-code">${p.arch.code}</span>
+               </div>
+               <div class="arch-big">
+                 <div class="arch-big-num">${p.arch.big}</div>
+                 <div class="arch-big-cap">${p.arch.cap}</div>
+               </div>
+             </div>`;
+
+        return `
+          <article class="card" data-category="${p.category}">
+            ${mediaHtml}
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-cat">${p.categoryLabel}</span>
+                <span>${p.date}</span>
+              </div>
+              <h3 class="card-title">${p.title}</h3>
+              <p class="card-summary">${p.summary}</p>
+              <div class="metrics-row">
+                ${p.metrics.map(m => `<span class="metric-chip">${m}</span>`).join('')}
+              </div>
+              <div class="tags-row">
+                ${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-secondary" data-open="${idx}">Quick Details</button>
+                <a class="btn btn-ghost" href="${REPO_BASE}${p.id}" target="_blank" rel="noopener">GitHub Folder →</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderGallery() {
+      galleryGrid.innerHTML = GALLERY.map((g, i) => `
+        <div class="gallery-item" data-img="${i}">
+          <div class="gallery-thumb">
+            <img src="${g.src}" alt="${g.title}" loading="lazy" />
+          </div>
+          <div class="gallery-caption">
+            <h4>${g.title}</h4>
+            <p>${g.caption}</p>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function openProjectModal(idx) {
+      const p = PROJECTS[idx];
+      modalCat.textContent = p.categoryLabel;
+      modalTitle.textContent = p.title;
+      modalSubtitle.textContent = `${p.role} · ${p.date}`;
+
+      let bodyHtml = "";
+      if (p.image) {
+        bodyHtml += `<div class="modal-img-wrap"><img src="${p.image}" alt="${p.title}" /></div>`;
+      }
+      bodyHtml += `<div class="metrics-row">${p.metrics.map(m => `<span class="metric-chip">${m}</span>`).join('')}</div>`;
+      bodyHtml += `<div class="modal-section-label">Verified Methodology &amp; Findings</div>`;
+      bodyHtml += `<ul class="modal-list">${p.bullets.map(b => `<li>${b}</li>`).join('')}</ul>`;
+      bodyHtml += `<div class="modal-section-label">Tools &amp; Stack</div>`;
+      bodyHtml += `<div class="tags-row">${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>`;
+      if (p.note) {
+        bodyHtml += `<div class="modal-note">${p.note}</div>`;
+      }
+      bodyHtml += `
+        <div class="modal-footer">
+          <button class="btn btn-secondary" onclick="closeModal()">Close</button>
+          <a class="btn btn-primary" href="${REPO_BASE}${p.id}" target="_blank" rel="noopener">Open Full README &amp; Code on GitHub →</a>
+        </div>
+      `;
+      modalBody.innerHTML = bodyHtml;
+      modalBackdrop.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function openImageModal(idx) {
+      const g = GALLERY[idx];
+      modalCat.textContent = "Visual Proof";
+      modalTitle.textContent = g.title;
+      modalSubtitle.textContent = g.caption;
+      modalBody.innerHTML = `
+        <div class="modal-img-wrap" style="margin-bottom:0.75rem;">
+          <img src="${g.src}" alt="${g.title}" style="max-height:70vh;" />
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" onclick="closeModal()">Close</button>
+          <a class="btn btn-primary" href="${g.src}" target="_blank" rel="noopener">Open Full-Resolution Image ↗</a>
+        </div>
+      `;
+      modalBackdrop.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeModal() {
+      modalBackdrop.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    renderProjects();
+    renderGallery();
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const filter = btn.dataset.filter;
+        document.querySelectorAll("#projectsGrid .card").forEach(card => {
+          card.classList.toggle("hidden", filter !== "all" && card.dataset.category !== filter);
+        });
+      });
+    });
+
+    grid.addEventListener("click", (e) => {
+      const target = e.target.closest("[data-open]");
+      if (target) openProjectModal(Number(target.dataset.open));
+    });
+
+    galleryGrid.addEventListener("click", (e) => {
+      const target = e.target.closest("[data-img]");
+      if (target) openImageModal(Number(target.dataset.img));
+    });
+
+    document.getElementById("modalClose").addEventListener("click", closeModal);
+    modalBackdrop.addEventListener("click", (e) => {
+      if (e.target === modalBackdrop) closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeModal();
+    });
+  </script>
+</body>
+</html>
